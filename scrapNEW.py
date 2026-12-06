@@ -7,7 +7,7 @@ import asyncio  # Added for delays in singing
 # Made by rafin / pythondudee / Gauss
 
 # Replace 'YOUR_BOT_TOKEN_HERE' with your actual Discord bot token
-TKN = 'OTU3MTIxNzYzMTA2NTE2OTkz.GsNTIG.rtU6YKlXGh5DOoP9QE4j12AIFDl9Ik28WWZBV4'
+TKN = 'hello world'
 
 client = commands.Bot(command_prefix='.')
 
